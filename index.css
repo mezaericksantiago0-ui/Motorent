@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Cursor personalizado */
+body {
+    cursor: url("img/moto_cursor.png"), auto;
+    font-family: Arial, sans-serif;
+}
+
+/* Fondo */
+.fondopagina {
+    background-image: url("img/fondo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Encabezado */
+.encabezado {
+    width: 90%;
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 20px;
+
+    background-color: rgba(0, 0, 0, 0.85);
+
+    border: 3px solid #E10600;
+    border-radius: 12px;
+
+    box-shadow: 0 0 20px rgba(225, 6, 0, 0.4);
+
+    display: flex;
+    justify-content: space-between; /* separa izquierda y derecha */
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* LOGO + TITULO (DERECHA) */
+#logotexto {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 110px;
+    height: auto;
+}
+
+#TITULOPRINCIPAL {
+    color: white;
+    font-size: 45px;
+    letter-spacing: 2px;
+}
+
+/* MENÚ (IZQUIERDA) */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* OPCIONES CAMBIADAS DE COLOR */
+nav a {
+    text-decoration: none;
+    color: white;
+
+    font-size: 17px;
+
+    background-color: #1f1f1f; /* nuevo color oscuro */
+    padding: 12px 18px;
+    border-radius: 50px;
+
+    border: 2px solid #E10600;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #E10600; /* rojo activo */
+    color: white;
+    transform: scale(1.05);
+}
